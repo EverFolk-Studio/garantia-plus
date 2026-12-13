@@ -22,11 +22,13 @@
 ## Capturas de pantalla
 
 <p align="center">
-  <img src="docs/assets/screenshot-cartera.png" width="240" alt="Cartera de garantías estilo Apple Wallet" />
-  &nbsp;&nbsp;
-  <img src="docs/assets/screenshot-escanear.png" width="240" alt="Escáner VisionKit e importación de fotos o PDF" />
-  &nbsp;&nbsp;
-  <img src="docs/assets/screenshot-archivo.png" width="240" alt="Archivo buscable por categorías" />
+  <img src="docs/assets/screenshot-cartera.png" width="190" alt="Cartera de garantías estilo Apple Wallet" />
+  &nbsp;
+  <img src="docs/assets/screenshot-detalle.png" width="190" alt="Detalle de garantía y metadatos" />
+  &nbsp;
+  <img src="docs/assets/screenshot-escanear.png" width="190" alt="Escáner VisionKit e importación de fotos o PDF" />
+  &nbsp;
+  <img src="docs/assets/screenshot-archivo.png" width="190" alt="Archivo buscable por categorías" />
 </p>
 
 ---
