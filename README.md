@@ -1,3 +1,7 @@
+<div align="center">
+  <img src="https://raw.githubusercontent.com/EverFolk-Studio/garantia-plus/main/assets/banner.png" alt="garantia-plus" width="100%" />
+</div>
+
 <p align="center">
   <img src="Assets.xcassets/AppIcon.appiconset/AppIcon-1024.png" width="110" height="110" alt="Garantía+ Logo" style="border-radius: 22px;" />
 </p>
