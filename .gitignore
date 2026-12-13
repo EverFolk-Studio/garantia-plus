@@ -1,0 +1,22 @@
+# Xcode & Build Artifacts
+build_local/
+DerivedData/
+xcuserdata/
+*.xcodeproj/
+*.xcworkspace/
+*.ipa
+*.xcarchive
+*.dSYM.zip
+*.dSYM
+
+# Local Secrets & Signing
+Local.xcconfig
+.env
+.env.*
+*.p12
+*.cer
+*.mobileprovision
+
+# System & Tools
+.DS_Store
+design-system/

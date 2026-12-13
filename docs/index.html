@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Garantía+ — Tu cartera local de garantías y facturas</title>
+  <meta name="description" content="App nativa para iOS (Swift 6, SwiftData, Vision OCR) 100 % local y privada para organizar garantías, tickets y facturas con avisos de vencimiento." />
+  <link rel="icon" type="image/png" href="assets/icon.png" />
+  <meta property="og:title" content="Garantía+ para iOS" />
+  <meta property="og:description" content="Organiza tus garantías y facturas de forma 100 % local, con escáner VisionKit, OCR y alertas antes del vencimiento." />
+  <meta property="og:image" content="assets/icon.png" />
+  <style>
+    :root {
+      --bg: #f5f5f7;
+      --card: #ffffff;
+      --text: #111827;
+      --muted: #6b7280;
+      --accent: #047857;
+      --border: #e5e7eb;
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "SF Pro Display", "SF Pro Text", system-ui, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.6;
+      -webkit-font-smoothing: antialiased;
+    }
+    .wrap { max-width: 860px; margin: 0 auto; padding: 48px 20px 72px; }
+    header { text-align: center; margin-bottom: 44px; }
+    .logo {
+      width: 96px; height: 96px; border-radius: 22px;
+      box-shadow: 0 10px 28px rgba(4, 120, 87, 0.18);
+      margin-bottom: 18px;
+    }
+    h1 { font-size: 2.4rem; letter-spacing: -0.03em; margin-bottom: 10px; }
+    .lead { color: var(--muted); font-size: 1.1rem; max-width: 600px; margin: 0 auto 24px; }
+    .actions { display: flex; gap: 12px; justify-content: center; flex-wrap: wrap; }
+    .btn {
+      display: inline-block; padding: 11px 22px; border-radius: 999px;
+      font-weight: 600; font-size: 0.95rem; text-decoration: none;
+    }
+    .btn-primary { background: var(--accent); color: #fff; }
+    .btn-secondary { background: var(--card); color: var(--text); border: 1px solid var(--border); }
+    .grid {
+      display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+      gap: 16px; margin-bottom: 40px;
+    }
+    .card {
+      background: var(--card); border: 1px solid var(--border);
+      border-radius: 16px; padding: 22px;
+    }
+    .card h2 { font-size: 1.05rem; margin-bottom: 6px; }
+    .card p { color: var(--muted); font-size: 0.94rem; }
+    .shots {
+      display: grid; grid-template-columns: repeat(auto-fit, minmax(210px, 1fr));
+      gap: 18px; margin-bottom: 40px; text-align: center;
+    }
+    .shot-card {
+      background: var(--card); border: 1px solid var(--border);
+      border-radius: 18px; padding: 14px;
+    }
+    .shot-card img {
+      width: 100%; max-width: 240px; border-radius: 22px;
+      border: 1px solid var(--border);
+    }
+    .shot-card span {
+      display: block; margin-top: 10px; font-size: 0.88rem;
+      font-weight: 600; color: var(--muted);
+    }
+    section.legal {
+      background: var(--card); border: 1px solid var(--border);
+      border-radius: 16px; padding: 28px; margin-bottom: 20px;
+    }
+    section.legal h2 { font-size: 1.25rem; margin-bottom: 10px; }
+    section.legal p, section.legal li { color: var(--muted); font-size: 0.95rem; }
+    section.legal ul { padding-left: 20px; margin-top: 8px; }
+    footer { text-align: center; color: var(--muted); font-size: 0.85rem; margin-top: 32px; }
+    footer a { color: var(--accent); text-decoration: none; }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <header>
+      <img class="logo" src="assets/icon.png" alt="Icono de Garantía+" />
+      <h1>Garantía+</h1>
+      <p class="lead">Tu cartera 100 % local para guardar garantías, tickets y facturas de tus compras con escáner, OCR en dispositivo y avisos antes del vencimiento.</p>
+      <div class="actions">
+        <a class="btn btn-primary" href="https://github.com/EverFolk-Studio/garantia-plus">Ver en GitHub</a>
+        <a class="btn btn-secondary" href="#privacidad">Política de Privacidad</a>
+      </div>
+    </header>
+
+    <div class="grid">
+      <div class="card">
+        <h2>Cartera estilo Apple Wallet</h2>
+        <p>Visualiza tus próximas garantías por vencer en un mazo de tarjetas apiladas y accede al historial completo al instante.</p>
+      </div>
+      <div class="card">
+        <h2>Escáner VisionKit + OCR</h2>
+        <p>Escanea tickets con la cámara o importa fotos y PDFs. Extrae tienda, fecha e importe directamente en tu iPhone.</p>
+      </div>
+      <div class="card">
+        <h2>Alertas locales inteligentes</h2>
+        <p>Programa recordatorios 7, 15, 30 o 60 días antes de que caduque cada cobertura sin depender de servidores.</p>
+      </div>
+      <div class="card">
+        <h2>Privacidad total (Class A)</h2>
+        <p>Persistencia local en SwiftData y adjuntos protegidos con <code>NSFileProtectionComplete</code>. Cero analítica y cero rastreo.</p>
+      </div>
+    </div>
+
+    <div class="shots">
+      <div class="shot-card">
+        <img src="assets/screenshot-cartera.png" alt="Cartera de garantías" loading="lazy" />
+        <span>Cartera Apple Wallet</span>
+      </div>
+      <div class="shot-card">
+        <img src="assets/screenshot-escanear.png" alt="Escáner y OCR" loading="lazy" />
+        <span>Escáner VisionKit + OCR</span>
+      </div>
+      <div class="shot-card">
+        <img src="assets/screenshot-archivo.png" alt="Archivo buscable" loading="lazy" />
+        <span>Archivo por categorías</span>
+      </div>
+    </div>
+
+    <section id="privacidad" class="legal">
+      <h2>Política de Privacidad</h2>
+      <p>Garantía+ funciona íntegramente en tu dispositivo iOS:</p>
+      <ul>
+        <li><strong>Sin servidores externos:</strong> No recopilamos, enviamos ni vendemos datos personales.</li>
+        <li><strong>Almacenamiento local:</strong> Tus garantías y recibos permanecen en el contenedor protegido de iOS hasta que los elimines desde <em>Ajustes &gt; Eliminar todos los datos</em> o desinstales la app.</li>
+        <li><strong>Cero rastreo:</strong> Sin cookies, sin SDKs de terceros y <code>NSPrivacyTracking: false</code>.</li>
+      </ul>
+    </section>
+
+    <section id="soporte" class="legal">
+      <h2>Soporte, Contacto y Términos</h2>
+      <p><strong>Titular:</strong> EverFolk Studio</p>
+      <p><strong>Contacto y soporte:</strong> <a href="mailto:contact@everfolkstudio.es" style="color:var(--accent);text-decoration:none;">contact@everfolkstudio.es</a></p>
+      <p><strong>Canal DMCA / Copyright:</strong> <a href="mailto:contact@everfolkstudio.es" style="color:var(--accent);text-decoration:none;">contact@everfolkstudio.es</a></p>
+      <p style="margin-top:8px;">Proyecto iOS nativo (iOS 17.0+, Swift 6). También puedes abrir un issue en el repositorio oficial de GitHub.</p>
+    </section>
+
+    <footer>
+      <p>&copy; 2026 EverFolk Studio &middot; Garantía+ &middot; <a href="https://github.com/EverFolk-Studio/garantia-plus">GitHub</a> &middot; <a href="#privacidad">Privacidad</a></p>
+    </footer>
+  </div>
+</body>
+</html>
