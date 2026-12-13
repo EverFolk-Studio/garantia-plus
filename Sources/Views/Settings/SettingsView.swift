@@ -336,7 +336,7 @@ struct TermsOfServiceView: View {
                     VStack(alignment: .leading, spacing: 12) {
                         Text("1. **Objeto:** Garantía+ es una herramienta de archivo personal local para registrar compras, tickets y plazos de garantía.")
                         Text("2. **Exactitud del OCR y recordatorios:** El reconocimiento de texto (OCR) y las alertas locales son ayudas organizativas. El usuario es responsable de verificar fechas e importes frente a la factura original.")
-                        Text("3. **Propiedad intelectual y DMCA:** Los derechos de la aplicación pertenecen a EverFolk Studio. Para notificaciones de derechos de autor o DMCA, escribe a contact@everfolkstudio.es.")
+                        Text("3. **Propiedad intelectual y DMCA:** Los derechos de la aplicación pertenecen a EverFolk Studio. Para notificaciones de derechos de autor o DMCA, escribe a copyright@everfolkstudio.es.")
                         Text("4. **Contacto:** Para soporte o consultas legales, contacta con contact@everfolkstudio.es.")
                     }
                     .font(.subheadline)
